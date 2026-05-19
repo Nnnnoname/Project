@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "title": "CASCATE DI TIVOLI",
+    "artist": "JEAN-HONORE FRAGONARD",
+    "location": "LOUVRE MUSEUM",
+    "year": 1761,
+    "image": "https://raw.githubusercontent.com/Nnnnoname/Project/main/images/cascate-di-tivoli.jpg"
+  },
+  {
+    "id": 2,
+    "title": "PORTPAIT OF VINCENT VAN GOGH",
+    "artist": "VINCENT VAN GOGH",
+    "location": "MUSEE D'ORSAY",
+    "year": 1886,
+    "image": "https://raw.githubusercontent.com/Nnnnoname/Project/main/images/van-gogh-portrait.jpg"
+  },
+  {
+    "id": 3,
+    "title": "UNEQUAL MARRIAGE",
+    "artist": "VASILY PUKIREV",
+    "location": "TRETYAKOV GALLERY",
+    "year": 1862,
+    "image": "https://raw.githubusercontent.com/Nnnnoname/Project/main/images/unequal-marriage.jpg"
+  },
+  {
+    "id": 4,
+    "title": "THE HAPPY VIOLINIST",
+    "artist": "GERARD VAN HONTHORST",
+    "location": "RIJKSMUSEUM",
+    "year": 1624,
+    "image": "https://raw.githubusercontent.com/Nnnnoname/Project/main/images/happy-violinist.jpg"
+  },
+  {
+    "id": 5,
+    "title": "THE ARCADIAN",
+    "artist": "JEAN-BAPTISTE CAMILLE COROT",
+    "location": "LOUVRE MUSEUM",
+    "year": 1834,
+    "image": "https://raw.githubusercontent.com/Nnnnoname/Project/main/images/arcadian.jpg"
+  },
+  {
+    "id": 6,
+    "title": "GOLFO DI NAPOLI",
+    "artist": "IVAN AIVAZOVSKY",
+    "location": "HERMITAGE MUSEUM",
+    "year": 1845,
+    "image": "https://raw.githubusercontent.com/Nnnnoname/Project/main/images/golfo-di-napoli.jpg"
+  },
+  {
+    "id": 7,
+    "title": "THE NIGHT WATCH",
+    "artist": "REMBRANDT VAN RIJN",
+    "location": "RIJKSMUSEUM",
+    "year": 1642,
+    "image": "https://raw.githubusercontent.com/Nnnnoname/Project/main/images/night-watch.jpg"
+  },
+  {
+    "id": 8,
+    "title": "STARRY NIGHT",
+    "artist": "VINCENT VAN GOGH",
+    "location": "MOMA",
+    "year": 1889,
+    "image": "https://raw.githubusercontent.com/Nnnnoname/Project/main/images/starry-night.jpg"
+  },
+  {
+    "id": 9,
+    "title": "THE PERSISTENCE OF MEMORY",
+    "artist": "SALVADOR DALI",
+    "location": "MOMA",
+    "year": 1931,
+    "image": "https://raw.githubusercontent.com/Nnnnoname/Project/main/images/persistence-of-memory.jpg"
+  },
+  {
+    "id": 10,
+    "title": "GUERNICA",
+    "artist": "PABLO PICASSO",
+    "location": "REINA SOFIA",
+    "year": 1937,
+    "image": "https://raw.githubusercontent.com/Nnnnoname/Project/main/images/guernica.jpg"
+  },
+  {
+    "id": 11,
+    "title": "THE KISS",
+    "artist": "GUSTAV KLIMT",
+    "location": "BELVEDERE",
+    "year": 1908,
+    "image": "https://raw.githubusercontent.com/Nnnnoname/Project/main/images/the-kiss.jpg"
+  },
+  {
+    "id": 12,
+    "title": "THE SCREAM",
+    "artist": "EDVARD MUNCH",
+    "location": "NATIONAL GALLERY",
+    "year": 1893,
+    "image": "https://raw.githubusercontent.com/Nnnnoname/Project/main/images/the-scream.jpg"
+  },
+  {
+    "id": 13,
+    "title": "GIRL WITH A PEARL EARRING",
+    "artist": "JOHANNES VERMEER",
+    "location": "MAURITSHUIS",
+    "year": 1665,
+    "image": "https://raw.githubusercontent.com/Nnnnoname/Project/main/images/girl-with-pearl.jpg"
+  },
+  {
+    "id": 14,
+    "title": "WATER LILIES",
+    "artist": "CLAUDE MONET",
+    "location": "MUSEE DE L'ORANGERIE",
+    "year": 1916,
+    "image": "https://raw.githubusercontent.com/Nnnnoname/Project/main/images/water-lilies.jpg"
+  },
+  {
+    "id": 15,
+    "title": "THE LAST SUPPER",
+    "artist": "LEONARDO DA VINCI",
+    "location": "SANTA MARIA DELLE GRAZIE",
+    "year": 1498,
+    "image": "https://raw.githubusercontent.com/Nnnnoname/Project/main/images/last-supper.jpg"
+  },
+  {
+    "id": 16,
+    "title": "THE BIRTH OF VENUS",
+    "artist": "SANDRO BOTTICELLI",
+    "location": "UFFIZI GALLERY",
+    "year": 1485,
+    "image": "https://raw.githubusercontent.com/Nnnnoname/Project/main/images/birth-of-venus.jpg"
+  },
+  {
+    "id": 17,
+    "title": "LAS MENINAS",
+    "artist": "DIEGO VELAZQUEZ",
+    "location": "PRADO MUSEUM",
+    "year": 1656,
+    "image": "https://raw.githubusercontent.com/Nnnnoname/Project/main/images/las-meninas.jpg"
+  },
+  {
+    "id": 18,
+    "title": "THE THINKER",
+    "artist": "AUGUSTE RODIN",
+    "location": "RODIN MUSEUM",
+    "year": 1902,
+    "image": "https://raw.githubusercontent.com/Nnnnoname/Project/main/images/the-thinker.jpg"
+  },
+  {
+    "id": 19,
+    "title": "AMERICAN GOTHIC",
+    "artist": "GRANT WOOD",
+    "location": "ART INSTITUTE OF CHICAGO",
+    "year": 1930,
+    "image": "https://raw.githubusercontent.com/Nnnnoname/Project/main/images/american-gothic.jpg"
+  },
+  {
+    "id": 20,
+    "title": "THE GREAT WAVE OFF KANAGAWA",
+    "artist": "KATSUSHIKA HOKUSAI",
+    "location": "METROPOLITAN MUSEUM",
+    "year": 1831,
+    "image": "https://raw.githubusercontent.com/Nnnnoname/Project/main/images/great-wave.jpg"
+  }
+]
